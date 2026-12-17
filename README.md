@@ -150,3 +150,10 @@ class imbalance and improve reliability.
 This project is for educational purposes only.
 It must not be used for medical advice or
 clinical decisions.
+## 13. Application Demo
+
+The following video demonstrates the MedQA Assistant
+running locally and generating an answer using
+the trained model.
+
+[Watch the Demo Video](./MedQA_Demo.mp4)
