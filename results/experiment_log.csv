@@ -1,0 +1,7 @@
+Experiment,Changed Parameter,Learning Rate,Temperature,Beta,Steps,Accuracy (%),Macro F1,Mean Reward
+Baseline,None,,,,0,12.0,0.0786,
+Experiment 1,Initial configuration,0.0001,1.2,0,50,53.0,0.3731,0.565
+Experiment 2,Temperature,0.0001,1.5,0,50,55.0,0.2366,0.51
+Experiment 3,Learning Rate,5e-05,1.5,0,50,55.0,0.2381,0.5225
+Experiment 4,Beta,5e-05,1.5,0.04,50,55.0,0.2397,0.4725
+Final Model,Best configuration,0.0001,1.2,0,50,55.0,0.2366,0.5225

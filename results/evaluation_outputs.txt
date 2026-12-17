@@ -1,0 +1,295 @@
+=== Original notebook cell index 10 ===
+
+===== BASELINE RESULTS =====
+Total questions: 100
+Correct answers: 12
+Baseline Accuracy: 12.00%
+
+Prediction Distribution:
+Counter({'maybe': 99, 'yes': 1})
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         yes       1.00      0.02      0.04        55
+          no       0.00      0.00      0.00        34
+       maybe       0.11      1.00      0.20        11
+
+    accuracy                           0.12       100
+   macro avg       0.37      0.34      0.08       100
+weighted avg       0.56      0.12      0.04       100
+
+
+
+=== Original notebook cell index 14 ===
+GRPO Trainer initialized successfully!
+Starting Experiment 1...
+
+
+===== EXPERIMENT 1 COMPLETED =====
+Training Steps: 50
+Training Time: 1.95 minutes
+Training Loss: 1.4901161193847657e-10
+Model saved successfully!
+Training logs saved successfully!
+
+
+=== Original notebook cell index 15 ===
+===== TRAINING ANALYSIS =====
+reward: 0.565000
+reward_std: 0.385320
+frac_reward_zero_std: 0.630000
+grad_norm: 5.496919
+
+===== BEFORE / AFTER TRAINING =====
+Before Accuracy: 12.00%
+After Accuracy: 53.00%
+Improvement: +41.00 percentage points
+Before Macro F1: 0.0786
+After Macro F1: 0.3731
+
+Prediction Distribution:
+Counter({'no': 57, 'yes': 43})
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         yes       0.67      0.53      0.59        55
+          no       0.42      0.71      0.53        34
+       maybe       0.00      0.00      0.00        11
+
+    accuracy                           0.53       100
+   macro avg       0.37      0.41      0.37       100
+weighted avg       0.51      0.53      0.50       100
+
+
+
+=== Original notebook cell index 16 ===
+Starting Experiment 2...
+
+===== EXPERIMENT 2 COMPLETED =====
+Temperature: 1.5
+Training Steps: 50
+Training Time: 1.25 minutes
+Training Loss: -2.9802322387695313e-10
+Model and logs saved successfully!
+
+
+=== Original notebook cell index 17 ===
+===== EXPERIMENT 2 - TRAINING ANALYSIS =====
+reward: 0.510000
+reward_std: 0.353435
+frac_reward_zero_std: 0.760000
+grad_norm: 2.687682
+
+===== EXPERIMENT COMPARISON =====
+Baseline Accuracy: 12.00%
+Experiment 1 Accuracy: 53.00%
+Experiment 2 Accuracy: 55.00%
+
+Baseline Macro F1: 0.0786
+Experiment 1 Macro F1: 0.3731
+Experiment 2 Macro F1: 0.2366
+
+Prediction Distribution:
+Counter({'yes': 100})
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         yes       0.55      1.00      0.71        55
+          no       0.00      0.00      0.00        34
+       maybe       0.00      0.00      0.00        11
+
+    accuracy                           0.55       100
+   macro avg       0.18      0.33      0.24       100
+weighted avg       0.30      0.55      0.39       100
+
+
+
+=== Original notebook cell index 18 ===
+Starting Experiment 3...
+
+===== EXPERIMENT 3 COMPLETED =====
+Learning Rate: 5e-05
+Temperature: 1.5
+Training Steps: 50
+Training Time: 1.29 minutes
+Training Loss: 7.450580596923829e-10
+Model and logs saved successfully!
+
+
+=== Original notebook cell index 19 ===
+===== EXPERIMENT 3 - TRAINING ANALYSIS =====
+reward: 0.522500
+reward_std: 0.352170
+frac_reward_zero_std: 0.760000
+grad_norm: 2.527685
+
+===== EXPERIMENT COMPARISON =====
+Baseline Accuracy: 12.00%
+Experiment 1 Accuracy: 53.00%
+Experiment 2 Accuracy: 55.00%
+Experiment 3 Accuracy: 55.00%
+
+Baseline Macro F1: 0.0786
+Experiment 1 Macro F1: 0.3731
+Experiment 2 Macro F1: 0.2366
+Experiment 3 Macro F1: 0.2381
+
+Prediction Distribution:
+Counter({'yes': 99, 'no': 1})
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         yes       0.56      1.00      0.71        55
+          no       0.00      0.00      0.00        34
+       maybe       0.00      0.00      0.00        11
+
+    accuracy                           0.55       100
+   macro avg       0.19      0.33      0.24       100
+weighted avg       0.31      0.55      0.39       100
+
+
+
+=== Original notebook cell index 20 ===
+Starting Experiment 4...
+
+===== EXPERIMENT 4 COMPLETED =====
+Beta: 0.04
+Learning Rate: 5e-05
+Temperature: 1.5
+Training Steps: 50
+Training Time: 1.61 minutes
+Training Loss: 0.022010401193983852
+Model and logs saved successfully!
+
+
+=== Original notebook cell index 21 ===
+===== EXPERIMENT 4 - TRAINING ANALYSIS =====
+reward: 0.472500
+reward_std: 0.382620
+frac_reward_zero_std: 0.610000
+grad_norm: 4.465771
+kl: 0.544387
+
+===== EXPERIMENT COMPARISON =====
+Baseline Accuracy: 12.00%
+Experiment 1 Accuracy: 53.00%
+Experiment 2 Accuracy: 55.00%
+Experiment 3 Accuracy: 55.00%
+Experiment 4 Accuracy: 55.00%
+
+Baseline Macro F1: 0.0786
+Experiment 1 Macro F1: 0.3731
+Experiment 2 Macro F1: 0.2366
+Experiment 3 Macro F1: 0.2381
+Experiment 4 Macro F1: 0.2397
+
+Prediction Distribution:
+Counter({'yes': 98, 'no': 2})
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         yes       0.56      1.00      0.72        55
+          no       0.00      0.00      0.00        34
+       maybe       0.00      0.00      0.00        11
+
+    accuracy                           0.55       100
+   macro avg       0.19      0.33      0.24       100
+weighted avg       0.31      0.55      0.40       100
+
+
+
+=== Original notebook cell index 22 ===
+Starting final model training...
+
+===== FINAL TRAINING COMPLETED =====
+Best configuration: Experiment 1
+Learning Rate: 0.0001
+Temperature: 1.2
+Training Steps: 50
+Training Time: 1.18 minutes
+Training Loss: 0.0
+Final Model Path: ./final_healthcare_model
+Final model saved successfully!
+
+
+=== Original notebook cell index 23 ===
+
+===== BEFORE / AFTER - VALIDATION SET =====
+Before Training Accuracy: 12.00%
+After Training Accuracy: 55.00%
+Before Macro F1: 0.0786
+After Macro F1: 0.2366
+
+===== FINAL TEST RESULTS =====
+Total Questions: 100
+Correct Answers: 55
+Test Accuracy: 55.00%
+Test Macro F1: 0.2543
+
+Prediction Distribution:
+Counter({'yes': 98, 'lethal': 1, 'no': 1})
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         yes       0.55      0.98      0.71        55
+          no       1.00      0.03      0.06        34
+       maybe       0.00      0.00      0.00        11
+
+   micro avg       0.56      0.55      0.55       100
+   macro avg       0.52      0.34      0.25       100
+weighted avg       0.64      0.55      0.41       100
+
+
+Final test results saved successfully!
+
+
+=== Original notebook cell index 24 ===
+===== FIVE EXAMPLES =====
+
+Example 1
+------------------------------------------------------------
+Question: Is non-invasive diagnosis of esophageal varices in patients with compensated hepatic cirrhosis possible by duplex Doppler ultrasonography?
+Ground Truth: yes
+Model Prediction: yes
+Reward: 1
+Result: CORRECT
+
+Example 2
+------------------------------------------------------------
+Question: Diagnostic and therapeutic ureteroscopy: is dilatation of ureteral meatus always necessary?
+Ground Truth: no
+Model Prediction: no
+Reward: 1
+Result: CORRECT
+
+Example 3
+------------------------------------------------------------
+Question: Does normothermic normokalemic simultaneous antegrade/retrograde perfusion improve myocardial oxygenation and energy metabolism for hypertrophied hearts?
+Ground Truth: no
+Model Prediction: yes
+Reward: 0
+Result: INCORRECT
+
+Example 4
+------------------------------------------------------------
+Question: Does HER2 immunoreactivity provide prognostic information in locally advanced urothelial carcinoma patients receiving adjuvant M-VEC chemotherapy?
+Ground Truth: maybe
+Model Prediction: yes
+Reward: 0
+Result: INCORRECT
+
+Example 5
+------------------------------------------------------------
+Question: Autoerotic asphyxiation: secret pleasure--lethal outcome?
+Ground Truth: yes
+Model Prediction: lethal
+Reward: 0
+Result: INCORRECT
+
+Five examples saved successfully!

@@ -1,0 +1,4 @@
+Model,Dataset,Accuracy (%),Macro F1
+Before Training,Validation,12.0,0.0786
+After Training,Validation,55.0,0.2366
+Final Test,Test,55.0,0.2543

@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Model weights and checkpoints
+*.safetensors
+*.bin
+checkpoint-*/
+.cache/
+
+# IDE
+.vscode/
+
+# Archives
+*.zip
+
+# System files
+.DS_Store
+Thumbs.db

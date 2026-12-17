@@ -1,0 +1,9 @@
+Model,Dataset,yes,no,maybe,invalid
+Ground Truth,Validation,55,34,11,0
+Baseline,Validation,1,0,99,0
+Experiment 1,Validation,43,57,0,0
+Experiment 2,Validation,100,0,0,0
+Experiment 3,Validation,99,1,0,0
+Experiment 4,Validation,98,2,0,0
+Ground Truth,Test,55,34,11,0
+Final Model,Test,98,1,0,1
