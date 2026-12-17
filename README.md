@@ -157,3 +157,22 @@ running locally and generating an answer using
 the trained model.
 
 [Watch the Demo Video](./MedQA_Demo.mp4)
+## 14. Prediction Examples
+
+The following examples were obtained from the
+final model evaluation on the test set.
+
+| Example (Question Topic) | Ground Truth | Prediction | Reward | Result |
+|---|---|---|---:|---|
+| Non-invasive diagnosis of esophageal varices | yes | yes | 1 | Correct |
+| Necessity of ureteral meatus dilatation | no | no | 1 | Correct |
+| Myocardial oxygenation and energy metabolism | no | yes | 0 | Incorrect |
+| Prognostic information from HER2 immunoreactivity | maybe | yes | 0 | Incorrect |
+| Lethal outcome of autoerotic asphyxiation | yes | lethal | 0 | Incorrect |
+
+The model answered two of these five examples
+correctly. The failures illustrate its bias
+toward the Yes class and its occasional generation
+of answers outside the expected labels.
+
+[View full prediction examples](./results/five_examples.csv)
